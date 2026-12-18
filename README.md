@@ -16,4 +16,3 @@ python task_4_sales_prediction/analysis.py
 ```
 
 Each project folder includes its raw data, analysis script, generated outputs, and detailed README.
-

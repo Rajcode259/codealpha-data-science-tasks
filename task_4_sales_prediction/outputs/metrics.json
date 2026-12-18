@@ -1,0 +1,12 @@
+{
+  "rows_analysed": 200,
+  "mae": 1.275,
+  "rmse": 1.705,
+  "r2": 0.906,
+  "intercept": 4.714,
+  "coefficients": {
+    "TV": 0.055,
+    "Radio": 0.101,
+    "Newspaper": 0.004
+  }
+}
