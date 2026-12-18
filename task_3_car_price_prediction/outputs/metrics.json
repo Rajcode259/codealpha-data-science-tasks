@@ -1,0 +1,7 @@
+{
+  "rows_analysed": 205,
+  "mae": 1246.0,
+  "rmse": 1819.28,
+  "r2": 0.958,
+  "features_before_encoding": 24
+}
